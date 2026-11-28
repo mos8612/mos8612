@@ -48,11 +48,11 @@
 
 > 프로젝트 이름을 클릭하면 시연 영상과 상세 내용을 확인할 수 있습니다.
 
-- 🥽 [**AVATAR-VR-Humanoid**](https://github.com/mos8612/AVATAR-VR-Humanoid) | 2025.04 ~ 2025.11  
+- 🤖 [**MCafe**](https://github.com/mos8612/MCafe-Robot-System)  
+  무인 점포에서 주문부터 제조, 서빙까지 전 과정을 자동화한 서비스 로봇 시스템
+
+- 🥽 [**AVATA**](https://github.com/mos8612/AVATAR-VR-Humanoid)  
   VR로 추적한 사용자의 움직임을 휴머노이드에 실시간으로 전달하는 원격 제어 시스템
 
-- 🛡️ [**RMP-System**](https://github.com/mos8612/RMP-System) | 2025.03 ~ 2025.08  
+- 🛡️ [**RMP System**](https://github.com/mos8612/RMP-System)  
   유해물질 취급 현장의 출입 보안과 자동 입출고를 통합 관리하는 스마트 안전 시스템
-
-- 🤖 [**MCafe-Robot-System**](https://github.com/mos8612/MCafe-Robot-System) | 2024.01 ~ 2024.11  
-  무인 점포에서 주문부터 제조, 서빙까지 전 과정을 자동화한 서비스 로봇 시스템
